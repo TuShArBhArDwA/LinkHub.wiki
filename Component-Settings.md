@@ -1,4 +1,4 @@
-## Editing Profile Photo
+## **Editing Profile Photo**
 ---
 We have two ways to edit profile photo.
 
