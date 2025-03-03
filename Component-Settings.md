@@ -1,32 +1,39 @@
-Editing Profile Photo
+## Editing Profile Photo
 We have two ways to edit profile photo.
 
-Upload logo.png to img folder
-Changing the src path of the image from HTML tags
-Upload logo.png To img Folder
-First, name your profile photo logo.png. Then open the files of the project and enter the img folder. Finally, drag your profile photo into the img folder. Press yes when it asks if you want to replace this existing file.
+- Upload logo.jpg to img folder
+- Changing the src path of the image from HTML tags
+### Upload `logo.jpg` To `img` Folder
+First, name your profile photo `logo.jpg`. Then open the files of the project and enter the img folder. Finally, drag your profile photo into the img folder. Press yes when it asks if you want to replace this existing file.
 
-Changing The src Path Of The Image From HTML Tags
-First, upload your profile photo to any image upload site, if you have any image link you don't need it. Then open the index.html file. Finally, look for the codes below.
+### Changing The `src` Path Of The Image From HTML Tags
+First, upload your profile photo to any image upload site, if you have any image link you don't need it. Then open the `index.html` file. Finally, look for the codes below.
 
+```
 <img src="img/logo.png" alt="Logo" />
-Then delete the img/logo.png text in the src section and paste the image link.
+```
+Then delete the `img/logo.jpg` text in the `src` section and paste the image link.
 
-Editing The Title And Description
-First open the index.html file. Then look for the codes below.
+### Editing The Title And Description
+First open the `index.html` file. Then look for the codes below.
 
+```
 <h1>Your Title</h1>
 <h2>Your Description</h2>
+```
+
 You can then change the texts as you wish.
 
-Editing Social Media Icons
-First open the index.html file. Then look for the codes below.
-
+### Editing Social Media Icons
+First open the `index.html` file. Then look for the codes below.
+```
 <section id="main_section_container_1" class="flex_column_center">
+```
 The code above is the starting code of the social media icons. The end of this code is as follows.
-
+```
 </section>
-We will add social media icons between these codes. As an example, I have added the Facebook social media icon code below. By the way, the #link inside the href="#link" text is the link of the social media icon. Don't forget to change this.
+```
+We will add social media icons between these codes. As an example, I have added the Facebook social media icon code below. By the way, the #link inside the `href="#link"` text is the link of the social media icon. Don't forget to change this.
 
 <div class="header_svg_item"> <a href="#link" target="_blank" rel="nofollow"> <svg enable-background="new 0 0 24 24" viewBox="0 0 24 24"> <path d="M23,12A11,11,0,1,0,10.279,22.865h0a11.08,11.08,0,0,0,3.436,0h0A10.952,10.952,0,0,0,23,12ZM10.859,21.935v-6.9a.5.5,0,0,0-.5-.5H8.193V12.5h2.166a.5.5,0,0,0,.5-.5V9.686c0-2.278,1.264-3.585,3.459-3.585a15.392,15.392,0,0,1,1.858.137V7.89h-.824l-.019,0a2,2,0,0,0-2.181,1.735,1.8,1.8,0,0,0-.011.4V12a.5.5,0,0,0,.5.5H15.97l-.312,2.035H13.641a.5.5,0,0,0-.5.5v6.9A10.124,10.124,0,0,1,10.859,21.935Zm3.282-.166V15.535h1.946a.5.5,0,0,0,.5-.425l.465-3.035a.5.5,0,0,0-.494-.575H14.141V10.016a1.267,1.267,0,0,1,.308-.821,1.218,1.218,0,0,1,.9-.3h1.324a.5.5,0,0,0,.5-.5V5.806a.5.5,0,0,0-.42-.494A16.661,16.661,0,0,0,14.325,5.1c-2.754,0-4.466,1.757-4.466,4.585V11.5H7.693a.5.5,0,0,0-.5.5v3.035a.5.5,0,0,0,.5.5H9.859v6.234a10,10,0,1,1,4.282,0Z"></path></svg> </a></div>
 That's it. If you want to add more icons, you can find them below.
